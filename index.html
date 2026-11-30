@@ -23,7 +23,7 @@
       <aside class="profile" aria-label="Profile and site navigation">
         <img
           class="profile-mark"
-          src="images/Sudharsan%20Photo%202.jpg"
+          src="images/Sudharsan Photo.jpeg"
           alt="Sudharsan Gopalakrishnan"
         >
         <h1 class="profile-name">Sudharsan Gopalakrishnan</h1>
@@ -34,8 +34,8 @@
         <nav class="primary-nav" aria-label="Main navigation">
           <a href="#about">About</a>
           <a href="#research">Research</a>
-          <a href="#publications">Publications</a>
-          <a href="#experience">Experience</a>
+          <a href="#publications">Publications &amp; Presentations</a>
+          <a href="#experience">Industry Experience</a>
           <a href="#projects">Projects</a>
           <a href="#leadership">Leadership &amp; Outreach</a>
           <a href="#earlier-work">Earlier Work</a>
@@ -50,7 +50,7 @@
           <p class="eyebrow">Academic profile</p>
           <h2>Reliable autonomous systems</h2>
           <p class="page-intro">
-            I am an undergraduate Computer Science student at Harvey Mudd College
+            I am a senior undergraduate Computer Science student at Harvey Mudd College
             studying how autonomous systems can perceive and navigate complex
             physical environments. My research spans computer vision, deep learning, autonomous navigation, and
             robotics.
@@ -93,7 +93,7 @@
             <article class="publication">
               <p class="publication-type">August 2023–May 2027 · Claremont, California</p>
               <h3>Harvey Mudd College</h3>
-              <p>B.S. in Computer Science · Harvey S. Mudd Merit Scholar</p>
+              <p>B.S. in Computer Science · Harvey S. Mudd Merit Scholar · 5x Dean's List</p>
               <p>
                 Relevant coursework: Computer Vision, Machine Learning,
                 Algorithms, Linear Algebra, Probability and Statistics,
@@ -107,74 +107,86 @@
         <section class="content-section" id="research">
           <div class="section-heading">
             <p class="eyebrow">03 / Research</p>
-            <h2>Research experience</h2>
+            <h2>Research Experience</h2>
           </div>
           <div class="section-copy">
             <p class="section-lead">
               I develop and evaluate methods for perception in challenging environments,
-               with an emphasis on uncertainty quantification and combining complementary
-               sources of information.
+              with an emphasis on uncertainty quantification and combining complementary
+              sources of information.
             </p>
             <div class="research-list">
               <article class="research-item">
                 <span class="item-number">01</span>
                 <div>
                   <h3>Depth Estimation Ensembles &amp; Perception Fusion</h3>
-                  <p class="research-meta">Lab for CATS · Harvey Mudd College · Sept 2026–Present</p>
-                  <p>
-                    Investigating how to combine depth representations from
-                    convolutional networks, vision transformers, latent
-                    diffusion models, and stereo geometry. Adapting
-                    monocular–stereo mutual-refinement methods toward
-                    model-agnostic fusion across diverse depth sources.
+                  <p class="research-meta">
+                    Lab for Cognition and Attention in Time and Space, Harvey Mudd College<br>
+                    Sept 2026–Present<br>
+                    Research Advisor: Dr. Calden Wloka
                   </p>
-                  <p><strong>Research question:</strong> How can complementary geometric and semantic depth cues be fused across different model architectures?</p>
+                  <p>
+                    Investigating depth model ensembles and iterative refinement frameworks such as MonSter to integrate complementary information across learning-based models and traditional methods (e.g. combining stereo disparity with monocular depth models like DepthAnythingV2) to estimate spatially varying scale and shift transformations for estimating absolute-scale metric depth.
+                  </p>
                 </div>
               </article>
               <article class="research-item">
                 <span class="item-number">02</span>
                 <div>
                   <h3>Uncertainty Quantification &amp; Autonomous Navigation</h3>
-                  <p class="research-meta">ML and Autonomy for Diverse Domains Lab · Jan–Sept 2026</p>
-                  <p>
-                    Developed rtCP, a conformal prediction framework for
-                    uncertainty-aware UAV semantic segmentation using CLIPSeg.
-                    It prododuces class-frequency-aware thresholds to address class
-                    imbalance. Evaluated against MC Dropout, regular split
-                    conformal prediction, and a per-class conformal baseline
-                    across two UAV image datasets, rtCP achieved at least 90%
-                    coverage for most object classes at a 90% target.
+                  <p class="research-meta">
+                    Machine Learning and Autonomy for Diverse Domains Lab, Harvey Mudd College<br>
+                    Jan 2026–Sept 2026<br>
+                    Research Advisor: Dr. Adyasha Mohanty
                   </p>
-                  <p><strong>Outcome:</strong> First-author paper in ION GNSS+ 2026 conference proceedings; poster presented at Stanford ACT4Aero conference 2026.</p>
+                  <p>
+                    Studied statistically grounded uncertainty quantification of learning-based vision models for safety-critical, GNSS-integrated navigation.
+                  </p>
+                  <p>
+                    Developed conformal prediction framework around CLIPSeg, a semantic segmentation model, introducing class-frequency-aware thresholds to improve coverage under severe class imbalance and real-world visual degradations (our method, rtCP), and compared against MC Dropout, regular split conformal prediction (bCP), and a per-class variant (per-class thresholds).
+                  </p>
+                  <p>
+                    rtCP achieved per-class coverage of at least 90% given target coverage 90% over most chosen classes evaluated across two UAV image datasets.
+                  </p>
                 </div>
               </article>
               <article class="research-item">
                 <span class="item-number">03</span>
                 <div>
                   <h3>Computer Vision &amp; Synthetic Data</h3>
-                  <p class="research-meta">ML and Autonomy for Diverse Domains Lab · 2025</p>
+                  <p class="research-meta">
+                    Machine Learning and Autonomy for Diverse Domains Lab, Harvey Mudd College<br>
+                    Jan 2025–Dec 2025<br>
+                    Research Advisor: Dr. Adyasha Mohanty
+                  </p>
                   <p>
-                    Curated wildfire simulation datasets using test-to-video (T2V)
-                    foundation models, enabling NeRF-based 3D scene reconstruction
-                    for autonomous drone navigation; developed novel benchmarks and
-                    evaluation protocols for T2V video outputs. Built synthetic terrain
-                    datasets using Stable Diffusion and ControlNet with Mars DEMS;
-                    fine-tuned YOLOv11 for crater detection.
+                    Curated wildfire simulation datasets using Text-to-Video (T2V) foundation models, enabling NeRF-based 3D scene reconstruction for autonomous drone navigation, and developed evaluation metrics for T2V video outputs.
+                  </p>
+                  <p>
+                    Built synthetic Martian terrain datasets using images generated from the Stable Diffusion model, modulated using ControlNet and Mars DEMs; fine-tuned individual YOLOv11 models on datasets with different proportions of synthetic images to assess impact of synthetic images on improving sim-to-real generalization.
                   </p>
                 </div>
               </article>
               <article class="research-item">
                 <span class="item-number">04</span>
                 <div>
-                  <h3>Signal Processing</h3>
-                  <p class="research-meta">Music Information Retrieval Lab · May 2024–Dec 2024</p>
+                  <h3>Signal Processing &amp; Sequence Alignment</h3>
+                  <p class="research-meta">
+                    Music Information Retrieval Lab, Harvey Mudd College<br>
+                    May 2024–Dec 2024<br>
+                    Research Advisor: Dr. Timothy Tsai
+                  </p>
                   <p>
-                    Proposed Sequential FlexDTW, a dynamic time warping
-                    approach with linear time complexity, fixed memory, and
-                    flexible local boundary alignment. It outperformed Online
-                    Time Warping (OTW) and matched or exceeded MrMsDTW and FastDTW
-                    across music-synchronization scenarios. Presented at
-                    International Audio Laboratories in Erlangen, Germany.
+                    Worked on Sequential FlexDTW, an offline alignment algorithm approximating Dynamic Time Warping (DTW) with linear time complexity and fixed memory constraints by processing a sequence of local pairwise cost matrices with finite amount of future context.
+                  </p>
+                  <p>
+                    Implemented a modified FlexDTW local path optimization with flexible boundary conditions, built to prevent degenerate alignment paths and closely track global DTW optimal paths.
+                  </p>
+                  <p>
+                    Evaluated alignment robustness across three music synchronization benchmarks; Sequential FlexDTW closely approximates DTW while outperforming Online Time Warping (OTW), FastDTW, and MrMsDTW.
+                  </p>
+                  <p>
+                    Presented at International Audio Labs, Erlangen, Germany (Summer 2024).
                   </p>
                 </div>
               </article>
@@ -185,18 +197,37 @@
         <section class="content-section" id="publications">
           <div class="section-heading">
             <p class="eyebrow">04 / Publications &amp; Presentations</p>
-            <h2>Selected work</h2>
+            <h2>Publications &amp; Presentations</h2>
           </div>
           <div class="section-copy">
             <article class="publication">
-              <p class="publication-type">Conference proceedings · First author · Presented</p>
+              <p class="publication-type">Conference Publications</p>
               <h3>Conformal Prediction for Statistically Controlled Perception Risk in Semantic Segmentation for GNSS-Integrated Navigation Systems</h3>
-              <p>ION GNSS+ · Sept 14–18, 2026 · Orlando, FL</p>
+              <p>Sudharsan Gopalakrishnan, Livia Ordonez, and Adyasha Mohanty.</p>
+              <p>ION GNSS+ 2026 · Orlando, FL · Sep 14–18, 2026</p>
+              <p>Published in conference proceedings; presented · <a href="https://doi.org/10.33012/2026.20690">DOI</a></p>
             </article>
             <article class="publication">
-              <p class="publication-type">Workshop poster · First author</p>
+              <p class="publication-type">Research Presentations</p>
               <h3>Conformal Prediction for Statistically Controlled Perception Risk in Semantic Segmentation for GNSS-Integrated Navigation Systems</h3>
               <p>Stanford ACT4Aero Workshop · Mar 31–Apr 2, 2026 · Stanford, CA</p>
+              <p>Poster presentation.</p>
+            </article>
+            <article class="publication">
+              <p class="publication-type">Research Presentations</p>
+              <h3>Text-to-Video Model Benchmark for Synthetic Wildfire Generation</h3>
+              <p>Harvey Mudd College 70th Anniversary Symposium · Sep 25, 2025 · Claremont, CA</p>
+              <p>Poster presentation.</p>
+            </article>
+            <article class="publication">
+              <p class="publication-type">Educational &amp; Outreach Presentations</p>
+              <h3>Purposeful Passions: Build an App for Social Good with Generative AI</h3>
+              <p>California 4-H State Leadership Conference · Jul 25, 2026 · UC Davis, CA</p>
+            </article>
+            <article class="publication">
+              <p class="publication-type">Educational &amp; Outreach Presentations</p>
+              <h3>STEM Leadership &amp; Mentorship: Building the Future Through Innovation and Guidance</h3>
+              <p>California 4-H State Leadership Conference · Jul 26, 2025 · UC Davis, CA</p>
             </article>
           </div>
         </section>
@@ -204,19 +235,23 @@
         <section class="content-section" id="experience">
           <div class="section-heading">
             <p class="eyebrow">05 / Experience</p>
-            <h2>Industry &amp; applied research</h2>
+            <h2>Industry Experience</h2>
           </div>
           <div class="section-copy">
             <article class="publication">
-              <p class="publication-type">June–August 2026 · Dublin, California</p>
-              <h3>Software Engineering Intern · Articul8 AI</h3>
+              <p class="publication-type">Jun 2026–Aug 2026 · Dublin, CA</p>
+              <h3>Software Engineering Intern -- Data Infrastructure &amp; Multimodal Retrieval · Articul8 AI</h3>
               <p>
-                Built automated API test suites across authentication and
-                retrieval paths in distributed datastore environments. Developed 
-                agentic retrieval harnesses to ingest, query, and evaluate results
-                against labeled ground truth. Chaos-tested durability and failure 
-                recovery. Compared vector, keyword, and fused retrieval on public
-                information-retireval datasets.
+                Built automated API test suites across authentication and retrieval paths in distributed datastore environments.
+              </p>
+              <p>
+                Developed agentic retrieval harnesses to ingest, query, and evaluate results against labeled ground truth.
+              </p>
+              <p>
+                Chaos-tested multi-node durability and failure recovery.
+              </p>
+              <p>
+                Evaluated vector, keyword, and fused retrieval approaches across public IR datasets.
               </p>
             </article>
           </div>
@@ -355,22 +390,39 @@
         <section class="content-section" id="honors">
           <div class="section-heading">
             <p class="eyebrow">09 / Honors</p>
-            <h2>Honors &amp; awards</h2>
+            <h2>Honors &amp; Awards</h2>
           </div>
           <div class="section-copy">
             <article class="publication">
-              <h3>Harvey S. Mudd Merit Scholar</h3>
-              <p>Harvey Mudd College</p>
+              <p class="publication-type">Aug 2023 · Harvey Mudd College</p>
+              <h3>Harvey S. Mudd Merit Award (2023–2027)</h3>
+              <p>Selected from the top admitted students for academic excellence and community contribution potential and awarded a four-year merit scholarship valued at $40,000.</p>
             </article>
             <article class="publication">
-              <p class="publication-type">2022–2026 · UC Davis</p>
-              <h3>Invited Workshop Speaker &amp; Presenter</h3>
-              <p>California 4-H State Leadership Conference · Five consecutive years</p>
+              <p class="publication-type">Apr 2026</p>
+              <h3>National Community Service Merit Award, United Nations Association of the United States of America (UNA-USA)</h3>
+              <p>Nationally recognized for completing 210 hours of community service during 2025-2026, with special dedication to advancing United Nations Sustainable Development Goal 4: Quality Education.</p>
             </article>
             <article class="publication">
-              <p class="publication-type">2023–2024</p>
-              <h3>Dean Memorial Legacy Scholarship</h3>
-              <p>California 4-H / UC Agriculture and Natural Resources</p>
+              <p class="publication-type">Apr 2026 · P-ai, Claremont Colleges</p>
+              <h3>Selected as Co-President, P-ai, Claremont Colleges</h3>
+              <p>Selected as Co-President for P-ai, an AI incubator supporting student-led projects in finance, sports, research, open to students across the Claremont Colleges.</p>
+            </article>
+            <article class="publication">
+              <p class="publication-type">Mar 2026 · National 4-H Council</p>
+              <h3>National 4-H Council’s Young Alumni Advisory Committee Finalist (2026)</h3>
+              <p>Selected as a national-level finalist for the 2026-2027 Young Alumni Advisory Committee in 4-H.</p>
+            </article>
+            <article class="publication">
+              <p class="publication-type">Feb 2026 · Harvey Mudd College</p>
+              <h3>2nd Place -- HMC DSSI Student Datathon for Social Impact</h3>
+              <p>Analyzed global child obesity trends using World Bank HNP data; built interactive policy timelines and cross-country prevalence visualizations.</p>
+              <p>Presented findings at the DIoDS Conference, Harvey Mudd College.</p>
+            </article>
+            <article class="publication">
+              <p class="publication-type">Mar 2024 · California 4-H / UC ANR</p>
+              <h3>Dean Memorial Legacy Scholarship -- California 4-H / UC ANR</h3>
+              <p>Statewide legacy scholarship awarded for exceptional leadership and community STEM impact during 2023-2024.</p>
             </article>
           </div>
         </section>
