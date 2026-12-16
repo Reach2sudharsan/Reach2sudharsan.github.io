@@ -1,3 +1,7 @@
 images/*
 !images/Sudharsan Photo.jpeg
+!images/depth.png
+!images/conformal.png
+!images/synthetic.png
+!images/dtw.png
 temp
