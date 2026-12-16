@@ -289,6 +289,27 @@ main {
   font-size: 0.9rem;
 }
 
+.research-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 320px;
+  margin-bottom: 0.85rem;
+  border: 1px solid #dfe6ec;
+  border-radius: 4px;
+  background: #edf2f5;
+  object-fit: contain;
+}
+
+.research-item .research-image-caption {
+  margin: -0.5rem 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-style: italic;
+  line-height: 1.4;
+  text-align: right;
+}
+
 .research-item .research-meta {
   color: var(--accent);
   font-family: var(--mono);
